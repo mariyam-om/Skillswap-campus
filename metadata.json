@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap Campus",
+  "description": "Peer-to-peer skill exchange platform for university students in Oman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
